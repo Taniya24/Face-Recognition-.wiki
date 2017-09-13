@@ -3,4 +3,4 @@
 Welcome to the Face-Recognition- wiki!
 
 
-[[dapi.png]]
+[[Face-Recognition/dapi.png]]
